@@ -23,8 +23,17 @@
 </div>
 
 <br/>
+## Achievements
 
----
+<div align="center">
+  <a href="https://cloud.layer5.io/user/14485a7e-ab86-4ea4-aa9c-a97dfc0c344e?tab=badges&badge=first-design">
+    <img
+      width="175px"
+      src="https://badges.layer5.io/assets/badges/first-design/first-design.png"
+      alt="Layer5 First Design Badge"
+    />
+  </a>
+</div>
 
 ## 👨‍💻 &nbsp;whoami
 
